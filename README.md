@@ -56,3 +56,11 @@ Niki
 Aspiring Data Engineer | Learning SQL Server, SSIS, and ETL Development.
 
 ⭐ Thank you for visiting my project!
+
+## Project Screenshots
+
+### Screenshot 1
+![SSIS Project Screenshot 1](ScreenShots/photo_2026-11-28_20-20-29.jpg)
+
+### Screenshot 2
+![SSIS Project Screenshot 2](ScreenShots/photo_2026-11-28_20-20-53.jpg)
